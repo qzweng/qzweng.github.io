@@ -21,13 +21,12 @@ latest_posts:
   enabled: false
 ---
 
-I joined [ByteDance Seed](https://seed.bytedance.com/) in June 2026. On the Model Infrastructure training team, I help train Seed models and build **reinforcement learning (RL) infrastructure**.
-
 My research interests encompass AI Infrastructure, Machine Learning Systems, and Cloud Computing, with a particular emphasis on **enhancing GPU cluster efficiency** and **optimizing training performance for large-scale generative models**, such as large language models (LLMs), multimodal LLMs (MLLMs), and diffusion transformers (DiTs).
 
-(1) From 2024 to May 2026, I **led the AI Infrastructure Research Center** at the Institute of Artificial Intelligence ([TeleAI](https://www.linkedin.com/company/the-institute-of-artificial-intelligence-china-telecom-teleai/)), [China Telecom](https://www.chinatelecom-h.com/en/global/home.php), where I oversaw initiatives to advance AI system capabilities.
-(2) Prior to this, I joined the [Shanghai AI Laboratory](https://www.shlab.org.cn/) in 2022 as a Systems Researcher, contributing to the systems for **large language model training and inference**.
-(3) Earlier, I gained valuable experience as a Research Intern at [Alibaba Cloud & Alibaba Group](https://www.alibabagroup.com/en-US), where I focused on **GPU cluster management and AI job scheduling** for over two years, beginning in 2020.
+(1) I joined the Model Infrastructure training team at [ByteDance Seed](https://seed.bytedance.com/) in June 2026. I contribute to **frontier model training** and optimize our **reinforcement learning (RL) framework and infrastructure**.<br>
+(2) From July 2024 to May 2026, I **led the AI Infrastructure Research Center** at [China Telecom](https://www.chinatelecom-h.com/en/global/home.php)’s Institute of Artificial Intelligence ([TeleAI](https://www.linkedin.com/company/the-institute-of-artificial-intelligence-china-telecom-teleai/)).<br>
+(3) From November 2022 to July 2024, I worked on **large language model training and inference** as a Systems Researcher at [Shanghai AI Laboratory](https://www.shlab.org.cn/).<br>
+(4) From June 2020 to October 2022, I worked on **GPU cluster management and AI job scheduling** as a Research Intern at [Alibaba Cloud and Alibaba Group](https://www.alibabagroup.com/en-US).
 
 I received my Ph.D. in Computer Science and Engineering from [The Hong Kong University of Science and Technology](https://hkust.edu.hk/) in 2022, under the guidance of Prof. [Wei Wang](https://www.cse.ust.hk/~weiwa/). I also hold a B.Eng. degree from [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/) in 2017 and enriched my academic journey with a study period at [UC Berkeley](https://www.berkeley.edu/) in 2015.
 
