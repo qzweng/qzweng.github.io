@@ -21,6 +21,8 @@ latest_posts:
   enabled: false
 ---
 
+I joined [ByteDance Seed](https://seed.bytedance.com/) in June 2026. On the Model Infrastructure training team, I help train Seed models and build **reinforcement learning (RL) infrastructure**.
+
 My research interests encompass AI Infrastructure, Machine Learning Systems, and Cloud Computing, with a particular emphasis on **enhancing GPU cluster efficiency** and **optimizing training performance for large-scale generative models**, such as large language models (LLMs), multimodal LLMs (MLLMs), and diffusion transformers (DiTs).
 
 (1) From 2024 to May 2026, I **led the AI Infrastructure Research Center** at the Institute of Artificial Intelligence ([TeleAI](https://www.linkedin.com/company/the-institute-of-artificial-intelligence-china-telecom-teleai/)), [China Telecom](https://www.chinatelecom-h.com/en/global/home.php), where I oversaw initiatives to advance AI system capabilities.
