@@ -1,0 +1,59 @@
+.footer-compact {
+  display: none;
+}
+
+@media (max-width: 575.98px), (orientation: landscape) and (max-height: 500px) and (max-width: 960px) {
+  .footer-compact {
+    display: inline;
+  }
+
+  .footer-details {
+    display: none;
+  }
+
+  html body {
+    padding-bottom: 0;
+  }
+
+  footer.fixed-bottom {
+    position: static;
+    margin-top: 2rem;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar .navbar-toggler-main {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .post-header .post-title {
+    font-size: clamp(1.75rem, 8vw, 2.25rem);
+  }
+
+  article .profile.float-left,
+  article .profile.float-right {
+    float: none !important;
+    width: min(60vw, 13rem);
+    margin: 0 auto 1rem;
+  }
+
+  article .social .contact-icons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+    max-width: 16rem;
+    margin: 0 auto;
+    font-size: 1.75rem;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 44px;
+      min-height: 44px;
+    }
+  }
+}

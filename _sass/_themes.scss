@@ -1,5 +1,7 @@
 /* Local override of al_folio_core _themes.scss — orange accent */
 
+@use "mobile";
+
 :root {
   color-scheme: light;
   --global-bg-color: #ffffff;
