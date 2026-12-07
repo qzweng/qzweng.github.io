@@ -14,8 +14,7 @@ social: true
 
 announcements:
   enabled: true
-  scrollable: true
-  limit: 6
+  scrollable: false
 
 latest_posts:
   enabled: false
